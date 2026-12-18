@@ -1,0 +1,12 @@
+{
+  "name": "sales-workflow-automation",
+  "version": "1.0.0",
+  "description": "Weekly lead prioritization and draft outreach messages with n8n, Airtable and Telegram: idempotent, concurrency-safe and fully testable without external accounts.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build/build.js",
+    "test": "node --test \"test/**/*.test.js\""
+  }
+}

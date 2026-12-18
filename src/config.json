@@ -1,0 +1,30 @@
+{
+  "workflow": "Sales · weekly drafts",
+  "command": "/drafts",
+  "env": "test",
+  "time_zone": "America/New_York",
+  "reference_date": null,
+  "max_drafts_per_week": 5,
+  "max_contact_attempts": 3,
+  "stale_after_days": 14,
+  "eligible_statuses": ["New", "Contacted"],
+  "weights": {
+    "priority": { "High": 30, "Medium": 20, "Low": 10 },
+    "stale_contact": 10,
+    "overdue_next_step": 5
+  },
+  "channel_order": ["Email", "Phone"],
+  "template_version": "template/outreach-v1",
+  "sender": "Alex",
+  "company_name": "Acme Ops (fictitious)",
+  "opt_out_text": "Reply STOP and we will not contact you again.",
+  "max_retries": 2,
+  "max_turns": 25,
+  "max_seconds": 120,
+  "max_message_age_s": 300,
+  "wait_429_s": 30,
+  "wait_error_s": 5,
+  "base_id": "REPLACE_BASE_ID",
+  "allowed_user_id": "REPLACE_USER_ID",
+  "allowed_chat_id": "REPLACE_CHAT_ID"
+}

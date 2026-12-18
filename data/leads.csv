@@ -1,0 +1,14 @@
+lead_id,company,contact_name,segment,email,phone,preferred_channel,priority,status,last_contact,attempts,next_step_date,do_not_contact,env,expected (not a field)
+L-001,Bluefin Freight (fictitious),Jordan Lee,Logistics,jordan@bluefin.example,,Email,High,New,,0,,false,test,eligible · 40
+L-002,Copperleaf Studio (fictitious),Sam Ortiz,Design,,+1-555-0102,Phone,Medium,New,,0,,false,test,eligible · 30
+L-003,Northgate Supplies (fictitious),Priya Shah,Wholesale,priya@northgate.example,+1-555-0103,Email,High,Contacted,2027-02-01,1,2027-03-01,false,test,eligible · 45
+L-004,Elm Street Bakery (fictitious),,Food & beverage,orders@elmstreet.example,,,Low,New,,0,,false,test,eligible · 20 (no contact name)
+L-005,Granite Peak Legal (fictitious),Chris Moe,Professional services,chris@granitepeak.example,,Email,High,New,,0,,true,test,excluded · do not contact
+L-006,Harbor Light Media (fictitious),Ana Ruiz,Media,ana@harborlight.example,,Email,Medium,Qualified,2027-02-20,2,,false,test,excluded · status
+L-007,Ironwood Builders (fictitious),Tom Hale,Construction,tom@ironwood.example,,Email,High,Contacted,2027-01-15,3,,false,test,excluded · 3 attempts
+L-008,Juniper Analytics (fictitious),Mia Chen,Software,mia@juniper.example,,Email,Medium,Contacted,2027-03-05,1,2027-03-20,false,test,excluded · next step in the future
+L-009,Kestrel Outfitters (fictitious),Leo Park,Retail,,,Email,Medium,New,,0,,false,test,excluded · no channel
+L-010,Lakeside Print (fictitious),Ivy Gold,Printing,ivy@lakeside.example,,Email,High,New,,0,,false,test,excluded · open draft
+L-011,Maple & Co Accounting (fictitious),Noah Bell,Professional services,noah@maple.example,,Email,Medium,Contacted,2027-01-10,2,,false,test,eligible · 30
+L-012,Nimbus Travel (fictitious),Eva Stone,Travel,eva@nimbus.example,,Email,Low,New,,0,,false,test,excluded · rejected this week
+L-013,Oakridge Florist (fictitious),Ben Fox,Retail,ben@oakridge.example,,Email,Low,New,,0,,false,test,eligible · 20 (loses tie to L-004)

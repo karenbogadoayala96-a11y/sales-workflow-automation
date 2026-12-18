@@ -1,0 +1,2 @@
+run_id,workflow,n8n_execution_id,trigger,idempotency_key,started_at,finished_at,status,units,airtable_calls,retries,error_message,env
+RUN-1,Sales · weekly drafts,100,telegram,sales-weekly-2027-W09-test,2027-03-02T14:00:00.000Z,2027-03-02T14:00:05.000Z,succeeded,2,8,0,,test

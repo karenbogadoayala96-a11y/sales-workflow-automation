@@ -1,0 +1,50 @@
+{
+  "Leads": {
+    "lead_id": { "type": "string" },
+    "company": { "type": "string" },
+    "contact_name": { "type": "string" },
+    "segment": { "type": "string" },
+    "email": { "type": "string" },
+    "phone": { "type": "string" },
+    "preferred_channel": { "type": "options", "options": ["Email", "Phone"] },
+    "priority": { "type": "options", "options": ["High", "Medium", "Low"] },
+    "status": { "type": "options", "options": ["New", "Contacted", "Qualified", "Customer", "Lost"] },
+    "last_contact": { "type": "date" },
+    "attempts": { "type": "number" },
+    "next_step_date": { "type": "date" },
+    "do_not_contact": { "type": "boolean" },
+    "env": { "type": "options", "options": ["test", "prod"] },
+    "score": { "type": "number" },
+    "last_selected": { "type": "date" }
+  },
+  "Drafts": {
+    "draft_id": { "type": "string", "computed": true },
+    "lead": { "type": "links" },
+    "channel": { "type": "options", "options": ["Email", "Phone"] },
+    "content": { "type": "string" },
+    "method": { "type": "options", "options": ["template", "ai"] },
+    "template_version": { "type": "string" },
+    "selection_reason": { "type": "string" },
+    "status": { "type": "options", "options": ["pending_review", "approved", "rejected", "sent_manually", "discarded"] },
+    "decision_date": { "type": "date" },
+    "idempotency_key": { "type": "string" },
+    "run": { "type": "links" },
+    "env": { "type": "options", "options": ["test", "prod"] }
+  },
+  "Runs": {
+    "run_id": { "type": "string", "computed": true },
+    "autonumber": { "type": "number", "computed": true },
+    "workflow": { "type": "string" },
+    "n8n_execution_id": { "type": "string" },
+    "trigger": { "type": "options", "options": ["telegram", "manual", "schedule"] },
+    "idempotency_key": { "type": "string" },
+    "started_at": { "type": "dateTime" },
+    "finished_at": { "type": "dateTime" },
+    "status": { "type": "options", "options": ["running", "succeeded", "skipped_duplicate", "stopped", "partial", "failed", "abandoned"] },
+    "units": { "type": "number" },
+    "airtable_calls": { "type": "number" },
+    "retries": { "type": "number" },
+    "error_message": { "type": "string" },
+    "env": { "type": "options", "options": ["test", "prod"] }
+  }
+}

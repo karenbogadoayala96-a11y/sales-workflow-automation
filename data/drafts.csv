@@ -1,0 +1,3 @@
+draft_id,lead,channel,content,method,template_version,selection_reason,status,decision_date,idempotency_key,run,env
+DRF-1,L-010,Email,Example draft (fictitious).,template,template/outreach-v1,Example.,pending_review,,draft-L-010-2027-W09,RUN-1,test
+DRF-2,L-012,Email,Example draft (fictitious).,template,template/outreach-v1,Example.,rejected,2027-03-09,draft-L-012-2027-W09,RUN-1,test
