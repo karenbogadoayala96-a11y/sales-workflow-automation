@@ -53,7 +53,7 @@ More detail in [docs/architecture.md](docs/architecture.md).
 Requires Node.js 22 or later. There are no dependencies.
 
 ```
-npm test          # 58 automated tests
+npm test          # 55 automated tests
 npm run build     # regenerate workflows/*.json after changing src/
 ```
 
